@@ -6,7 +6,7 @@ tokenName: "536b79427269646765"
 # Could be one of "trace", "attention" of "info"
 # By default is "trace"
 logLevel: "info"
-userDbPath: "python3 quick_connect.py connect"
+userDbPath: "testUser.db"
 
 # atlas:
 #   coreProvider:
