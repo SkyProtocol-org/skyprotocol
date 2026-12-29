@@ -1,0 +1,24 @@
+name: Quick Connect offline tests
+on:
+  pull_request:
+    paths:
+      - quick_connect.py
+      - config/quick-connect.ch
+      - config/test-config.yaml
+      - testUser.db
+      - tests/test_quick_connect.py
+      - .github/workflows/quick-connect.yml
+
+permissions:
+  contents: read
+
+jobs:
+  quick-connect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Test local preflight with Ubuntu Python and python3-cryptography
+        run: /usr/bin/python3 -B -m unittest discover -s tests -p test_quick_connect.py -v

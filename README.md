@@ -1,4 +1,4 @@
-# Sky Protocol
+# Skgrid-Protocol
 
 Sky Protocol is infrastructure for modular blockchains, starting with
 a Data Availability Network.
@@ -51,4 +51,4 @@ Sky Protocol is distributed under the Apache License, version 2.0. See the file 
 
 ### More information
 
-For more information on Sky Protocol, see our [website](https://skyprotocol.org).
+For more information on Sky Protocol, see our [website](https://aura-sky.skygrid-protocol.net
